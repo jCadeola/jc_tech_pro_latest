@@ -1,0 +1,21 @@
+{
+  "centralRepo": "jCadeola/jc_tech_pro_latest",
+  "keepLastPerApp": 3,
+  "apps": {
+    "jc-pdf-pro": {
+      "tagPrefix": "jc-pdf-pro-v",
+      "kind": "apk",
+      "assetName": "JC-PDF-PRO-latest.apk",
+      "stableUrl": "https://pdf.jctechpro.tech/downloads/JC-PDF-PRO-latest.apk"
+    },
+    "jc-musics-pro": {
+      "tagPrefix": "jc-musics-pro-v",
+      "kind": "web-dist",
+      "assetNamePatterns": [
+        "jc-musics-pro-v{version}-dist.zip",
+        "jc-musics-pro-v{version}-SHA256SUMS.txt"
+      ],
+      "stableUrl": "https://musics.jctechpro.tech/"
+    }
+  }
+}
