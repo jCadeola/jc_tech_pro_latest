@@ -16,6 +16,11 @@
         "jc-musics-pro-v{version}-SHA256SUMS.txt"
       ],
       "stableUrl": "https://musics.jctechpro.tech/"
+    },
+    "jc-computer-pro": {
+      "tagPrefix": "jc-computer-pro-v",
+      "kind": "apk",
+      "assetName": "JC-COMPUTER-PRO-latest.apk"
     }
   }
 }
